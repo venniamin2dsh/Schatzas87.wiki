@@ -1,3 +1,3 @@
  Diamonds are in carats. What is important when you buy them, tell you the secret of carat diamonds!
   Carat diamond is a warm dream for girls who like jewelry[[this](https://www.getnamenecklace.com/)]. Many friends are not clear about the size of the carat. In fact, the carat is very light, only 0.2 grams per carat. The creation of this carat unit is really for diamonds. In 1907, the weight of a diamond of 1 carat was equal to 200 milligrams, which became the standard for the weight of diamonds used so far.
-  Many gems are now using units of carat diamonds, and prices are calculated in carats. Therefore, friends who like jewelry[[this top](https://www.etsy.com)] must know the size of the carat. The price of a carat of diamonds 
+  Many gems are now using units of carat diamonds, and prices are calculated in carats. Therefore, friends who like jewelry must know the size of the carat. The price of a carat of diamonds 
